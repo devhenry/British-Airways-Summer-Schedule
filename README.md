@@ -21,7 +21,7 @@ The most influential feature by a significant margin is `BUSINESS_CLASS_SEATS`, 
 *   `BUSINESS_CLASS_SEATS` was identified as the most significant predictor with an importance score of approximately 0.3775, suggesting a strong correlation between the number of business class seats and high economy seat capacity.
 *   Other important features include flight haul type (`HAUL_SHORT` - 0.0550), arrival regions (`ARRIVAL_REGION_Europe` - 0.0388, `ARRIVAL_REGION_North America` - 0.0375), and specific aircraft types (`AIRCRAFT_TYPE_B777` - 0.0357).
 
-### Insights or Next Steps
+### Insights 
 
 *   The strong predictive power of `BUSINESS_CLASS_SEATS` suggests that flight configurations or aircraft types that offer more business class seats also tend to have higher economy seat capacity. This could indicate specific aircraft models or routes where higher overall capacity is utilized.
 *   Further investigation could involve analyzing the correlation between `BUSINESS_CLASS_SEATS` and `ECONOMY_SEATS` directly, and potentially exploring non-linear relationships or interactions between `BUSINESS_CLASS_SEATS` and other top features.
